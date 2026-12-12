@@ -116,6 +116,7 @@ Leet Code Solutions
 | [3875-construct-uniform-parity-array-i](https://github.com/vikash1630/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/vikash1630/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/vikash1630/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/vikash1630/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -202,6 +203,7 @@ Leet Code Solutions
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/vikash1630/LeetCode-Solutions/tree/main/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
 | [3870-count-commas-in-range](https://github.com/vikash1630/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vikash1630/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/vikash1630/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -317,6 +319,7 @@ Leet Code Solutions
 | [2333-minimum-sum-of-squared-difference](https://github.com/vikash1630/LeetCode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vikash1630/LeetCode-Solutions/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3536-maximum-product-of-two-digits](https://github.com/vikash1630/LeetCode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/vikash1630/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -482,6 +485,7 @@ Leet Code Solutions
 | [1903-largest-odd-number-in-string](https://github.com/vikash1630/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2126-destroying-asteroids](https://github.com/vikash1630/LeetCode-Solutions/tree/master/2126-destroying-asteroids) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vikash1630/LeetCode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/vikash1630/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
